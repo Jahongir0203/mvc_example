@@ -1,0 +1,14 @@
+{
+  "back": "BACK",
+  "get_started": "START",
+  "next": "NEXT",
+  "onboarding_subtitle1": "With {name}, you can manage your daily tasks for free and easily",
+  "onboarding_subtitle2": "You can create your own routine to be more productive on {name}",
+  "onboarding_subtitle3": "You can organize your daily tasks by adding them to separate categories",
+  "onboarding_title1": "Manage your tasks",
+  "onboarding_title2": "Create a daily routine",
+  "onboarding_title3": "Organize your tasks",
+  "please_login": "Sign in to your account or create a new account to continue",
+  "skip": "SKIP",
+  "welcome_app": "Welcome to {name}"
+}

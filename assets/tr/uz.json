@@ -1,0 +1,14 @@
+{
+  "back": "ORQAGA",
+  "get_started": "BOSHLASH",
+  "next": "KEYINGI",
+  "onboarding_subtitle1": "{name} orqali kundalik vazifalaringizni bepul va oson boshqarishingiz mumkin",
+  "onboarding_subtitle2": "{name} ilovasida samarador bo‘lish uchun shaxsiy tartibingizni yaratishingiz mumkin",
+  "onboarding_subtitle3": "Kundalik vazifalaringizni alohida toifalarga qo‘shish orqali tartibga solishingiz mumkin",
+  "onboarding_title1": "Vazifalaringizni boshqaring",
+  "onboarding_title2": "Kundalik tartib yarating",
+  "onboarding_title3": "Vazifalaringizni tartiblang",
+  "please_login": "Davom etish uchun hisobingizga kiring yoki yangi hisob yarating",
+  "skip": "O‘TKAZIB YUBORISH",
+  "welcome_app": "{name} ga xush kelibsiz"
+}
