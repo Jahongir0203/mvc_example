@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:mvc_example/controllers/locale_controller.dart';
+import 'package:mvc_example/controllers/splash_controller.dart';
 import 'package:mvc_example/controllers/theme_controller.dart';
 import 'package:mvc_example/router/app_router.dart';
 import 'package:mvc_example/services/cache/app_cache.dart';
@@ -24,6 +25,7 @@ void main() async {
             create: (context) => sl<LocaleController>()..init(supportedLocales),
           ),
           ChangeNotifierProvider(create: (_) => sl<ThemeController>()..init()),
+          ChangeNotifierProvider(create: (context) => sl<SplashController>()),
         ],
         child: const MyApp(),
       ),
